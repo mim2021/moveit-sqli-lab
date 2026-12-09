@@ -4,6 +4,10 @@ A tiny, deliberately vulnerable web app inspired by the **MOVEit Transfer breach
 It shows how SQL injection lets an attacker bypass a login and steal a whole database table, and how
 parameterized queries stop both attacks.
 
+**Video presentation:** https://youtu.be/s1EnibR93c0
+
+**Slides:** [presentation/MOVEit-final-project.pptx](presentation/MOVEit-final-project.pptx) (narration script in the speaker notes)
+
 > **For learning only.** The server listens on `127.0.0.1`, so only your own computer can reach it.
 > Never expose it to a network, and only test SQL injection on systems you own or are explicitly allowed to test.
 
